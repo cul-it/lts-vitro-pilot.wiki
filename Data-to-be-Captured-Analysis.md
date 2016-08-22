@@ -1,0 +1,12 @@
+- [Local authorities created originally in an Artstor SharedShelf instance]()
+- [Local authorities created originally in a local repository project/system (GloPAD)]()
+- Library of Congress Name Authority File
+- Library of Congress Subject Headings
+- OCLC Faceted Application of Subject Terminology
+- OCLC Virtual International Authority File
+- Wikidata
+- Geonames
+- Getty Art and Authorities Thesaurus
+- Getty United List of Artist Names
+- Getty Thesaurus of Geographic Names
+- Cornell VIVO instance
