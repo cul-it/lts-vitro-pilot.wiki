@@ -48,7 +48,25 @@ Covers agents? Some Persons, some Organizations... need to confirm.
             - *genderId* : Not always present when *biography* is present. Just gives a 8 digit identifier of some sort, but the identifier is stored as a str (not int). '11309227' == 'Male', '11309228' == 'Female'.
             - *gender* : Not always present when *biography* is present. Gives either 'Male' or 'Female'. Uncertain what other options there are.
             - *birthPlace* : Not always present when *biography* is present. Just appears once, gives '_id' of None. ?
-    - terms
+    - *terms* : Always used. Gives the actual resource names as dictionary, similar structure to *roles*.
+        - *count* : number of terms attached to this resource / concept.
+        - *term* : list of dicts for each term, len of this list given in count.
+            - *preferred* : Always present when *term* is present. Boolean. Gives preferred term if there are multiple.
+            - *termSource* : Always present when *term* is present. List of dicts, similar to nested *roles*, perhaps. Dicts give the following fields:
+                - *_id* : Always present when *termSource* is present. Identifier, all digits, variable length. Applies to SharedShelf identifiers for the termSource resource.
+                - *page* : Not always present when *termSource* is present. Not at all a page value. Sometimes an id.loc.gov URL (not URI, gives .html file ending), sometimes just the LoC identifier (e.g., 'n123456'), one 'Online' value, one VIAF URI.
+                - *sourceDetail* : Always present when *termSource* is present, although sometimes just an empty list. Was this originally to have SharedShelf authorities align with the Getty usage of bibo:Document / bibo:DocumentPart for something approaching an 860 in MARC Authorities? Gives list of dictionaries that expand on the *page* value, above.:
+                    - *preferred* : Always present when *sourceDetail* is present and not an empty list. Boolean. Gives preferred term source if there are multiple.
+                    - *term* : Always present when *sourceDetail* is present and not an empty list. Just repeats the value from *page*, above.
+                    - *sourceTypeId* : Always present when *sourceDetail* is present and not an empty list. Gives Artstor sourceType identifier number, no idea what the identifier links to (all look the same, although some VIAF, some LC, etc.).
+                    - *sourceTypeText* : Always present when *sourceDetail* is present and not an empty list. All say 'Page no'. Think this is an Artstor display thing. Have no meaning here.
+                - *preferred* :
+                - *name* :
+            - *name* : String. literal form of the name. Last Name, First Name where applicable. Nicknames where all that's known. Some include life dates (error?). Some Organizations (with place of activity in parentheses - again, error?).
+            - *language* : All empty lists.
+            - *_id* : Always present when *term* is present. Identifier, always 10 digits. Applies to SharedShelf identifiers for the term.
+            - *displayText* : Not always included when *term* is present. Always 'NA' when it is present.
+            - *displayTerm* : Not always included when *term* is present. Boolean. gives 'False' in all cases used here.
     - createdOn
     - modifiedOn
     - contributors
