@@ -18,7 +18,7 @@ Descriptive - Entities
 conceptDetailInfo/biographies/biography[m]/deathPlace/tgnId (TGN URI can be generated from this)
 - **Place of Birth**: conceptDetailInfo/biographies/biography[m]/birthPlace/name or
 conceptDetailInfo/biographies/biography[m]/birthPlace/tgnId (TGN URI can be generated from this)
- -**Year of Death**: conceptDetailInfo/biographies/biography[m]/deathDate/year plus conceptDetailInfo/biographies/biography[m]/deathDate/epoch - find way to encode this information in 1 literal
+-**Year of Death**: conceptDetailInfo/biographies/biography[m]/deathDate/year plus conceptDetailInfo/biographies/biography[m]/deathDate/epoch - find way to encode this information in 1 literal
 - **Year of Birth**: conceptDetailInfo/biographies/biography[m]/birthDate/year plus conceptDetailInfo/biographies/biography[m]/birthDate/epoch - find way to encode this information in 1 literal
 - **Gender** : conceptDetailInfo/biographies/biography[m]/gender
 - **Preferred Gender** : conceptDetailInfo/biographies/biography[m]/preferredGender
