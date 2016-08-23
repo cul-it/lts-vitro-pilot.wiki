@@ -1,30 +1,43 @@
 Preliminary Profile Mapping
 ===========================
 
+Primarily contains Agents, either Person or Corporate. Question of breaking out Building entities (appear as Corporate entities right now).
+
 Descriptive - Entities
 ----------------------
 
-### Agents
+- **Role** : conceptDetailInfo/roles/role/name
+- **Preferred Role** : conceptDetailInfo/roles/role[m]/name when conceptDetailInfo/roles/role[m]/preferred == True
+- **Preferred Name** : conceptDetailInfo/biographies/biography[m]/preferredTerm
+- **Scope Note** : conceptDetailInfo/notes/note[m]/noteText
+- **Biographical Note** : conceptDetailInfo/biographies/biography[m]/name
+- **Bibliographical Note** : conceptDetailInfo/bibliographies/bibliography[m]/sourceText
+- **Bibliographical URL**: conceptDetailInfo/bibliographies/bibliography[m]/url
+- **Preferred Biographical Note** : conceptDetailInfo/biographies/biography[m]/name when conceptDetailInfo/biographies/biography[m]/preferred == True
+- **Place of Death**: conceptDetailInfo/biographies/biography[m]/deathPlace/name or
+conceptDetailInfo/biographies/biography[m]/deathPlace/tgnId (TGN URI can be generated from this)
+- **Place of Birth**: conceptDetailInfo/biographies/biography[m]/birthPlace/name or
+conceptDetailInfo/biographies/biography[m]/birthPlace/tgnId (TGN URI can be generated from this)
+ -**Year of Death**: conceptDetailInfo/biographies/biography[m]/deathDate/year plus conceptDetailInfo/biographies/biography[m]/deathDate/epoch - find way to encode this information in 1 literal
+- **Year of Birth**: conceptDetailInfo/biographies/biography[m]/birthDate/year plus conceptDetailInfo/biographies/biography[m]/birthDate/epoch - find way to encode this information in 1 literal
+- **Gender** : conceptDetailInfo/biographies/biography[m]/gender
+- **Preferred Gender** : conceptDetailInfo/biographies/biography[m]/preferredGender
+- **Nationality** : conceptDetailInfo/nationalities/nationality[m]/name
+- **Preferred Nationality** : conceptDetailInfo/nationalities/nationality[m]/name when conceptDetailInfo/nationalities/nationality[m]/preferred == True
+- **Located at (Corporate Bodies only)** : conceptDetailInfo/events/event[m]/placeName
 
-**Role** : conceptDetailInfo/roles/role/name
+Descriptive & Administrative - Authorities / Concepts
+-----------------------------------------------------
 
-
-Descriptive - Authorities / Concepts
-------------------------------------
-
-### Agents
-
-Administrative - Entities
--------------------------
-
-### Agents
-
-
-
-Administrative - Authorities
-----------------------------
-
-### Agents
+- **ArtStor Display Text** : conceptDetailInfo/displayText
+- **SharedShelf Concept ID** : conceptDetailInfo/conceptId
+- **SharedShelf Legacy ID** : conceptDetailInfo/legacyId
+- **ArtStor Heading** : conceptDetailInfo/terms/term[m]/name with language tag /conceptDetailInfo/terms/term[m]/language[n]/name
+- **Preferred ArtStor Heading** : conceptDetailInfo/terms/term[m]/name with language tag /conceptDetailInfo/terms/term[m]/language[n]/name when conceptDetailInfo/terms/term[m]/preferred == True
+- **Authority Source Note** : /conceptDetailInfo/terms/term[m]/termSource[n]/name Clean this up to be proper sameAs URIs.
+- **Created On** : conceptDetailInfo/createdOn
+- **Modified On** : conceptDetailInfo/modifiedOn
+- **Source** : "SharedShelf"
 
 Data Dumps
 ==========
