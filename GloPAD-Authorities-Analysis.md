@@ -1,5 +1,5 @@
 GloPAD Authorities / Entities
-===========================
+-----------------------------
 
 Contains entity types including:
 
@@ -12,11 +12,11 @@ Others related to Works (digital and intellectual) to be modeled, stored in repo
 Descriptive - Agent Entities
 ----------------------------
 
-#### Agent: Performing Arts Group
+### Agent: Performing Arts Group
 
 - Date created, Date dissolved / Coverage.temporal: DC, The extent or scope of the content of the resource. With the temporal attribute, this means a temporal period label, date, or date range.
-- PA Group Name, PA Group Alternate Name, PA Group Associated Person(s) / Creator: DC, An entity primarily responsible for making the content of the resource. Examples of a Creator include a person, an organization, or a service.
-- Associated Person Function / Creator.Role: VRA, The names, appellations, or other identifiers assigned to an individual, group, corporate body, or other entity that has contributed to the design, creation, production, manufacture, or alteration of the work or image.
+- **Preferred Name** : d_person / d_person_group (confirm usage) : PA Group Name, PA Group Alternate Name, PA Group Associated Person(s) / Creator: DC, An entity primarily responsible for making the content of the resource. Examples of a Creator include a person, an organization, or a service.
+- **Role** : d_role (various Event roles for agents): Associated Person Function / Creator.Role: VRA, The names, appellations, or other identifiers assigned to an individual, group, corporate body, or other entity that has contributed to the design, creation, production, manufacture, or alteration of the work or image.
 - Date Created / Date.Beginning: VRA, [Beginning of] range of dates associated with the creation, design, production, presentation, performance, construction, or alteration, etc. of the work or image.
 - Date Dissolved / Date.Completion: VRA, [End of] range of dates associated with the creation, design, production, presentation, performance, construction, or alteration, etc. of the work or image.
 - PA Group Alternate Name Type / Related Works-Relationship Type: CDWA, The kind of relationship between the work being described and another work.
@@ -32,46 +32,35 @@ Descriptive - Agent Entities
 
 ### Agent: Person
 
-- Birth Date, Death Date / Coverage.temporal: DC, The extent or scope of the content of the resource. With the temporal attribute, this means a temporal period label, date, or date range.
+- **Place of Death / Place of Birth**: Birth Date, Death Date / Coverage.temporal: DC, The extent or scope of the content of the resource. With the temporal attribute, this means a temporal period label, date, or date range.
 - Person Primary Name / Creator: DC, An entity primarily responsible for making the content of the resource. Examples of a Creator include a person, an organization, or a service.
-- Birth Date (exact), Death Date (exact)  / Creator Identification – Birth Date Creator Identification – Death Date: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
+- **Death Date / Birth Date**: Birth Date (exact), Death Date (exact)  / Creator Identification – Birth Date Creator Identification – Death Date: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
 - Dates Active / Creator Identification – Earliest Active Date Creator Identification – Latest Active Date: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
-- Gender / Creator Identification – Gender: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
-- Genre Specialization / Creator Identification – Life Roles: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
-- Country / Creator Identification – Nationality/Citizenship: CDWA, An indication of the country or nation-state where the individual was born or of which he or she is a citizen or member, or in which a corporate body operated. Nationality and citizenship should be broadly interpreted; this is not a legalistic definition.
-- Geographic Affiliations / Creator Identification – Places of Activity: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
+- **Gender** : Gender / Creator Identification – Gender: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
+- **Role** : d_role (various Event roles for agents): Genre Specialization / Creator Identification – Life Roles: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
+- **Nationality**: Country / Creator Identification – Nationality/Citizenship: CDWA, An indication of the country or nation-state where the individual was born or of which he or she is a citizen or member, or in which a corporate body operated. Nationality and citizenship should be broadly interpreted; this is not a legalistic definition.
+- **Geographic Affiliations** : Geographic Affiliations / Creator Identification – Places of Activity: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
 - Alternate Name / Creator Identification – Variant Names: CDWA, Information about artists, architects, and other individuals and corporate bodies responsible for the design and production of works of art and architecture. This authority may also be used to store information about patrons and other people or corporate bodies important to the record for the work.
 - Cultural Identity / Culture: VRA, The name of the culture, people (ethnonym), or adjectival form of a country name from which a Work or Image originates or with which the Work or Image has been associated.
-- Person Alternate Name Type / Related Works-Relationship Type: CDWA, The kind of relationship between the work being described and another work.
-- Person {isPartOf} PA Group Affiliations, Institutional Affiliations / Relation.isPartOf: DC, The described resource is a physical or logical part of the referenced resource.
+- **Alternate Name(s)** : d_person_altname, d_person_altnametype : Person Alternate Name Type / Related Works-Relationship Type: CDWA, The kind of relationship between the work being described and another work.
+- **Affiliation** : d_person_affiliation (how differ from role?) : Person {isPartOf} PA Group Affiliations, Institutional Affiliations / Relation.isPartOf: DC, The described resource is a physical or logical part of the referenced resource.
 - Bibliographic References / Relation.isReferencedBy: DC, The described resource is referenced, cited, or otherwise pointed to by the referenced resource.
-- Person Primary Name Source / Relation.isReferencedBy: DC, The described resource is referenced, cited, or otherwise pointed to by the referenced resource.
+- **Preferred Name** : d_person : Person Primary Name Source / Relation.isReferencedBy: DC, The described resource is referenced, cited, or otherwise pointed to by the referenced resource.
 - Person {references} Page Numbers Referenced / Relation.references: DC, The described resource references, cites, or otherwise points to the referenced resource.
 - Person entering data / Cataloging History - Cataloger Name : CDWA, Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
 - Date entered / Cataloging History – Date : Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
 - Administrative fields: Editorial Approval, PA Content Approval, Migrated Record Approved
-- Notes
+- **Notes**: Notes
+-
 
-#### Database table fields?
+### Database table fields not mapped to above?
 
-- **Role** : d_role (various Event roles for agents)
 - **Preferred Role** :
-- **Preferred Name** : d_person / d_person_group (confirm usage)
-- **Alternate Name(s)** : d_person_altname, d_person_altnametype
-- **Affiliation** : d_person_affiliation (how differ from role?)
 - **Biographical Note** :
-- **Place of Death**:
-- **Place of Birth**:
-- **Death Date**:
-- **Birth Date**:
-- **Gender**
-- **Nationality**
 - **Country/ies of Residence**
 - **Genre specialization**
-- **Geographic Affiliations**
 - **Performing Art Group Affiliations**
-- **Notes**
-- **Located at (Corporate Bodies only)** : d_person_geographic_affiliation (check usage)
+- **Located at** : d_person_geographic_affiliation
 - **??** : d_person_russian
 - Person Character:
 - personID
@@ -79,9 +68,15 @@ Descriptive - Agent Entities
 - instrumentID
 - roleID
 - characterID
-- createDateID dissolveDateID placeID
-namenotes
-lastUpdatedByID lastUpdatedDateID editorialApprovalID PAContentApprovalID INTEGER migrationApprovalID
+- createDateID
+- dissolveDateID
+- placeID
+- namenotes
+- lastUpdatedByID
+- lastUpdatedDateID
+- editorialApprovalID
+- PAContentApprovalID
+- migrationApprovalID
 
 Descriptive - Event Entities
 ----------------------------
@@ -103,7 +98,7 @@ Descriptive - Event Entities
 - Administrative fields: Editorial Approval, PA Content Approval, Migrated Record Approved
 - Notes
 
-#### Event? Production
+### Event? Production
 
 - Production Location(s) / Coverage.spatial: DC, The extent or scope of the content of the resource. With the spatial attribute, this means the spatial location (a place name or geographic coordinates).
 - Beginning Date, End Date / Coverage.temporal: DC, The extent or scope of the content of the resource. With the temporal attribute, this means a temporal period label, date, or date range.
@@ -125,7 +120,25 @@ Descriptive - Event Entities
 - Administrative fields: Editorial Approval, PA Content Approval, Migrated Record Approved
 - Notes
 
-#### Database table fields?
+###?? : Performing Arts
+
+- Associated Geographical Region PA Group: PA Group Location(s) / Coverage.spatial: DC, The extent or scope of the content of the resource. With the spatial attribute, this means the spatial location (a place name or geographic coordinates).
+- Cultural Identity / Culture: VRA, The name of the culture, people (ethnonym), or adjectival form of a country name from which a Work or Image originates or with which the Work or Image has been associated.
+- PA Alternate Name Type / Related Works-Relationship Type: CDWA, The kind of relationship between the work being described and another work.
+- Performing Arts {hasPart} Associated PA Group(s) / Relation.hasPart: DC, The described resource includes the referenced resource either physically or logically.
+- PA: Associated Historical Period / Style/Period.Period: VRA, A defined style, historical period, group, school, dynasty, movement, etc. whose characteristics are represented in the Work or Image.
+- PA General Genre/Type, Arts of Performance / Subject: DC, The topic of the content of the resource. Typically, a Subject will be expressed as keywords, key phrases or classification codes that describe a topic of the resource. Recommended best practice is to select a value from a controlled vocabulary or formal classification scheme.
+- PA Name / Title: DC, A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
+- PA Alternate Name / Title.alternative: DC, Any form of the title used as a substitute or alternative to the formal title of the resource. This qualifier can include Title abbreviations as well as translations.
+- Performing Arts: Is this PA performed contemporarily?
+- PA Performing Roles
+- PA Instrumentation
+- Person entering data / Cataloging History - Cataloger Name : CDWA, Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
+- Date entered / Cataloging History – Date : Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
+- Administrative fields: Editorial Approval, PA Content Approval, Migrated Record Approved
+- Notes
+
+### Database table fields?
 
 - d_performance
 - d_instrument
@@ -170,7 +183,7 @@ Descriptive - Event Entities
 Descriptive - Place Entities
 ----------------------------
 
-#### Place (Geo / Admin)
+### Place (Geo / Admin)
 
 - Primary Name / Coverage.spatial: DC, The extent or scope of the content of the resource. With the spatial attribute, this means the spatial location (a place name or geographic coordinates).
 - Open/Creation Date, Close/Destroyed Date / Coverage.temporal: DC, The extent or scope of the content of the resource. With the temporal attribute, this means a temporal period label, date, or date range.
@@ -190,7 +203,7 @@ Descriptive - Place Entities
 - Administrative fields: Editorial Approval, PA Content Approval, Migrated Record Approved
 - Notes
 
-#### Database fields?
+### Database fields?
 
 - d_place
 - d_place_altname
@@ -218,7 +231,7 @@ GloPAD Datastore
 
 Waiting for access to MongoDB (I think it was MongoDB database) to analyze. Following is based on [GloPAD Migration documentation](https://github.com/cul-it/glopad-migration).
 
-#### Biographical Reference
+### Biographical Reference
 
 - d_bibliography
 - d_biblio_author
@@ -230,14 +243,14 @@ Waiting for access to MongoDB (I think it was MongoDB database) to analyze. Foll
 - d_biblio_emedium
 - d_biblio_persontype
 
-#### Performance
+### Performance
 
 - d_performance
 - d_instrument
 - d_instrumentation
 - d_associated_movement
 
-#### Performing Art
+### Performing Art
 
 - d_performing_arts
 - d_pa_group
@@ -247,9 +260,9 @@ Waiting for access to MongoDB (I think it was MongoDB database) to analyze. Foll
 - d_pa_group_altnametype
 - d_pa_altnametype
 
-#### Performing Art Group
+### Performing Art Group
 
-#### Person
+### Person
 
 - d_person
 - d_person_altname
@@ -260,7 +273,7 @@ Waiting for access to MongoDB (I think it was MongoDB database) to analyze. Foll
 - d_person_group
 - d_person_altnametype
 
-#### Piece
+### Piece
 
 - d_piece
 - d_piece_altname
@@ -269,7 +282,7 @@ Waiting for access to MongoDB (I think it was MongoDB database) to analyze. Foll
 - d_piece_altname_type
 - d_piece_relation_type
 
-#### Place
+### Place
 
 - d_place
 - d_place_altname
@@ -277,7 +290,7 @@ Waiting for access to MongoDB (I think it was MongoDB database) to analyze. Foll
 - d_place_affiliation
 - d_place_type
 
-#### Production
+### Production
 
 - d_production
 - d_production_altname
@@ -285,11 +298,11 @@ Waiting for access to MongoDB (I think it was MongoDB database) to analyze. Foll
 - d_production_altname_type
 - d_production_type
 
-#### Source Object
+### Source Object
 
 - d_source_object
 
-#### Other (Work, Structural TBD)
+### Other (Work, Structural TBD)
 
 - d_date
 - d_era
@@ -310,16 +323,13 @@ Waiting for access to MongoDB (I think it was MongoDB database) to analyze. Foll
 - d_color_palette
 - d_part_of_body
 - d_language
-
 - d_component
 - d_component_type
 - d_component_geographic_affiliation
-
 - d_format
 - d_formatsubcategory
 - d_formatcategory
 - d_named_genre
-
 - d_structure_division
 - d_digdoc
 - d_collection
