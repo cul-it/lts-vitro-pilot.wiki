@@ -1,6 +1,4 @@
-# GloPAD Authorities / Entities
-
-Preliminary Profile Mapping
+GloPAD Authorities / Entities
 ===========================
 
 Contains entity types including:
