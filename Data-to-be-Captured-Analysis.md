@@ -1,5 +1,5 @@
-- [Local authorities created originally in an Artstor SharedShelf instance](SharedShelf-Local-Authorities-Analysis.md)
-- [Local authorities created originally in a local repository project/system (GloPAD)](GloPAD-Authorities-Analysis.md)
+- [Local authorities created originally in an Artstor SharedShelf instance](SharedShelf-Local-Authorities-Analysis)
+- [Local authorities created originally in a local repository project/system (GloPAD)](GloPAD-Authorities-Analysis)
 - Library of Congress Name Authority File
 - Library of Congress Subject Headings
 - OCLC Faceted Application of Subject Terminology
