@@ -51,7 +51,6 @@ Descriptive - Agent Entities
 - Date entered / Cataloging History – Date : Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
 - Administrative fields: Editorial Approval, PA Content Approval, Migrated Record Approved
 - **Notes**: Notes
--
 
 ### Database table fields not mapped to above?
 
