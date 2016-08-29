@@ -3,105 +3,102 @@ LTS Vitro Pilot Profiles
 
 We may decide to not include all the following information, or to include it as is. These profiles are primarily generated from analysis of the data and metadata we wish to move into this system from legacy datasets.
 
-### foaf:Agent > foaf:Person // madsrdf:Authority 
+### schema:Person, foaf:Person // madsrdf:Authority
 
 #### RWO/Entity - Descriptive
 
-| Field                  | Namespace Term  | Range               |
-| ---------------------- | --------------- | ------------------- |
-| Affiliation            |
-| Alternate Name         |
-| Biography              |
-| Birth Date             |
-| Countries of Residence |
-| Dates Active           |
-| Death Date             |
-| First Name             |
-| Gender                 |
-| Genre Specialization   |
-| Geographic Affiliation |
-| Last Name              |
-| Middle Name            |
-| Nationality            |
-| Nickname               |
-| Places of Activity     |
-| Place of Birth         |
-| Place of Death         |
-| Preferred Biography    |
-| Preferred Gender       |
-| Preferred Name         |
-| Preferred Nationality  |
-| Preferred Role         |
-| Role                   |
-| Scope Note             |
-| Surname                |
+| Field                  | Namespace Term         | Range               |
+| ---------------------- | ---------------------- | ------------------- |
+| Affiliation            | madsrdf:hasAffiliation | madsrdf:Affiliation |
+| Alternate Name         | schema:alternateName   | Literal             |
+| Biography              |                        |                     |
+| Birth Date             | schema:birthDate       | schema:Date         |
+| Countries of Residence |                        |                     |
+| Dates Active           |                        |                     |
+| Death Date             | schema:deathDate       | schema:Date         |
+| First Name             | schema:givenName       | literal             |
+| Gender                 | schema:gender          | schema:Male/Female or literal|
+| Genre Specialization   |                        |                     |
+| Geographic Affiliation |                        |                     |
+| Last Name              | schema:familyName      | literal             |
+| Middle Name            |                        |                     |
+| Nationality            | schema:nationality     | schema:Country      |
+| Nickname               |                        |                     |
+| Places of Activity     |                        |                     |
+| Place of Birth         | schema:birthPlace      | schema:Place        |
+| Place of Death         | schema:deathPlace      | schema:Place        |
+| Preferred Biography    |                        |                     |
+| Preferred Gender       |                        |                     |
+| Preferred Name         |                        |                     |
+| Preferred Nationality  |                        |                     |
+| Preferred Role         |                        |                     |
+| Role                   |                        |                     |
+| Scope Note             |                        |                     |
 
-#### Authority/Concept - Descriptive, Administrative
+#### madsrdf:Authority, skos:Concept - Descriptive, Administrative
 
 | Field                     | Namespace Term  | Range               |
 | ------------------------- | --------------- | ------------------- |
-| Authority Source Note     |
-| ArtStor Display Text      |
-| ArtStor Heading           |
-| Bibliography              |
-| Bibliography URL          |
-| Created On                |
-| Editorial Approval        |
-| Migrated Record Approved  |
-| Modified On               |
-| Preferred ArtStor Heading |
-| PA Content Approval       |
-| SharedShelf Concept ID    |
-| SharedShelf Legacy ID     |
-| Source                    |
+| Authority Source Note     |                 |                     |
+| ArtStor Display Text      |                 |                     |
+| ArtStor Heading           |                 |                     |
+| Bibliography              |                 |                     |
+| Bibliography URL          |                 |                     |
+| Created On                |                 |                     |
+| Editorial Approval        |                 |                     |
+| Migrated Record Approved  |                 |                     |
+| Modified On               |                 |                     |
+| Preferred ArtStor Heading |                 |                     |
+| PA Content Approval       |                 |                     |
+| SharedShelf Concept ID    |                 |                     |
+| SharedShelf Legacy ID     |                 |                     |
+| Source                    | dcterms:source  | literal for auth datastore |
 
-### Agents > Corporate (> Performing Arts Groups?)
+### foaf:Organization, foaf:Group, schema:PerformingGroup
 
 #### Descriptive - Entities
 
-| Field                 | Namespace Term  | Range               |
-| --------------------- | --------------- | ------------------- |
-| Alternate Name        |
-| Associated Groups     |
-| Associated Style      |
-| Biography             |
-| Genre Specialization  |
-| Located at            |
-| Nationality           |
-| Nickname              |
-| Date created          |
-| Date dissolved        |
-| Preferred Biography   |
-| Preferred Gender      |
-| Preferred Name        |
-| Preferred Nationality |
-| Preferred Role        |
-| Role                  |
-| Scope Note            |
-| Type                  |
-| Year of Death         |
-| Year of Birth         |
+| Field                 | Namespace Term       | Range               |
+| --------------------- | -------------------- | ------------------- |
+| Alternate Name        | schema:alternateName |                     |
+| Associated Groups     |                      |                     |
+| Associated Style      |                      |                     |
+| Biography             |                      |                     |
+| Genre Specialization  |                      |                     |
+| Located at            |                      |                     |
+| Nationality           |                      |                     |
+| Nickname              |                      |                     |
+| Date created          |                      |                     |
+| Date dissolved        |                      |                     |
+| Preferred Biography   |                      |                     |
+| Preferred Gender      |                      |                     |
+| Preferred Name        |                      |                     |
+| Preferred Nationality |                      |                     |
+| Preferred Role        |                      |                     |
+| Role                  |                      |                     |
+| Scope Note            |                      |                     |
+| Type                  |                      |                     |
 
-#### Descriptive & Administrative - Authorities / Concepts
+#### madsrdf:Authority, skos:Concept - Descriptive, Administrative
 
 | Field                     | Namespace Term  | Range               |
 | ------------------------- | --------------- | ------------------- |
-| Authority Source Note     |
-| ArtStor Display Text      |
-| ArtStor Heading           |
-| Bibliography              |
-| Bibliography URL          |
-| Created On                |
-| Editorial Approval        |
-| Migrated Record Approved  |
-| Modified On               |
-| Preferred ArtStor Heading |
-| PA Content Approval       |
-| SharedShelf Concept ID    |
-| SharedShelf Legacy ID     |
-| Source                    |
+| Authority Source Note     |                 |                     |
+| ArtStor Display Text      |                 |                     |
+| ArtStor Heading           |                 |                     |
+| Bibliography              |                 |                     |
+| Bibliography URL          |                 |                     |
+| Created On                |                 |                     |
+| Editorial Approval        |                 |                     |
+| Migrated Record Approved  |                 |                     |
+| Modified On               |                 |                     |
+| Preferred ArtStor Heading |                 |                     |
+| PA Content Approval       |                 |                     |
+| SharedShelf Concept ID    |                 |                     |
+| SharedShelf Legacy ID     |                 |                     |
+| Source                    |                 |                     |
 
-### Events < Performances, Productions
+### schema:Event < Performances, Productions
 
 #### Descriptive - Entities
 
@@ -112,31 +109,40 @@ Descriptive - Event Entities
 | --------------------- | --------------- | ------------------- |
 | Alternate Name        |
 
-### Work/Event - Performance
+### Work/Event - Performance, Production
 
-- Performance Place / Coverage.spatial: DC, The extent or scope of the content of the resource. With the spatial attribute, this means the spatial location (a place name or geographic coordinates).
-- Performance Date / Coverage.temporal: DC, The extent or scope of the content of the resource. With the temporal attribute, this means a temporal period label, date, or date range.
-- Performance Person / Creator: DC, An entity primarily responsible for making the content of the resource. Examples of a Creator include a person, an organization, or a service.
-- Performance Person Function (subdivided into Instrument, Performing Role, Character Name) / Creator.Role: VRA, The names, appellations, or other identifiers assigned to an individual, group, corporate body, or other entity that has contributed to the design, creation, production, manufacture, or alteration of the work or image.
-- Performance Date / Date [Used for performances/activities; Date.created used for Objects]: DC, A date associated with an event in the life cycle of the resource.
-- Performance Language(s) / Language: DC, A language of the intellectual content of the resource. Recommended best practice is to use RFC 3066, which, in conjunction with ISO 639, defines two- and three-letter primary language tags with optional subtags.
+#### Descriptive - Entities
+
+| Field                 | Namespace Term       | Range               |
+| --------------------- | -------------------- | ------------------- |
+| Alternate Name        | schema:alternateName |                     |
+| Associated Groups     |                      |                     |
+| Associated Style      |                      |                     |
+| Contributors          |                      |                     |
+| Genre Specialization  |                      |                     |
+| Located at            |                      |                     |
+| Nationality           |                      |                     |
+| Nickname              |                      |                     |
+| Date                  |                      |                     |
+| Language              |                      |                     |
+| Place                 |                      |                     |
+| Preferred Gender      |                      |                     |
+| Preferred Name        |                      |                     |
+| Preferred Nationality |                      |                     |
+| Preferred Role        |                      |                     |
+| Other Participants    |                      |                     |
+| Scope Note            |                      |                     |
+| Type                  |                      |                     |
+
+
 - Performance {hasPart} Performance Section, Performance Section of Piece / Relation.hasPart: DC, The described resource includes the referenced resource either physically or logically.
 - Performance {isPartOf} Performance Production / Relation.isPartOf: DC, The described resource is a physical or logical part of the referenced resource.
 - Performance {isVersionOf} Performance Piece / Relation.isVersionOf: DC, The described resource is a version, edition, or adaptation of the referenced resource. Changes in version imply substantive changes in content rather than differences in format.
-- Character Type
-- Person entering data / Cataloging History - Cataloger Name : CDWA, Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
-- Date entered / Cataloging History – Date : Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
-- Administrative fields: Editorial Approval, PA Content Approval, Migrated Record Approved
-- Notes
 
-### Event? Production
+### Event?
 
-- Production Location(s) / Coverage.spatial: DC, The extent or scope of the content of the resource. With the spatial attribute, this means the spatial location (a place name or geographic coordinates).
-- Beginning Date, End Date / Coverage.temporal: DC, The extent or scope of the content of the resource. With the temporal attribute, this means a temporal period label, date, or date range.
 - PA Group(s) in Production, Production Person Component: Component Associated Person / Creator: DC, An entity primarily responsible for making the content of the resource. Examples of a Creator include a person, an organization, or a service.
 - Production Person Function (subdivided into Instrument, Performing Role, Character Name) / Creator.Role: VRA, The names, appellations, or other identifiers assigned to an individual, group, corporate body, or other entity that has contributed to the design, creation, production, manufacture, or alteration of the work or image.
-- Beginning Date / Date.Beginning: VRA, [Beginning of] range of dates associated with the creation, design, production, presentation, performance, construction, or alteration, etc. of the work or image.
-- End Date / Date.Completion: VRA, [End of] range of dates associated with the creation, design, production, presentation, performance, construction, or alteration, etc. of the work or image.
 - Production Elements / Description.abstract: DC, A summary of the content of the resource.
 - Production Alternate Name Type; Type(s) of Production / Related Works-Relationship Type: CDWA, The kind of relationship between the work being described and another work.
 - Bibliographic References / Relation.isReferencedBy: DC, The described resource is referenced, cited, or otherwise pointed to by the referenced resource.
@@ -146,10 +152,6 @@ Descriptive - Event Entities
 - Production Name, Production Piece(s) / Title: DC, A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
 - Production Alternate Name / Title.alternative: DC, Any form of the title used as a substitute or alternative to the formal title of the resource. This qualifier can include Title abbreviations as well as translations.
 - Character Type
-- Person entering data / Cataloging History - Cataloger Name: CDWA, Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
-- Date entered / Cataloging History – Date: Documentation of the creation and modification of the description of a work, including who made the description and when, along with any relevant notes. This category also describes any subsequent revisions made by the author or any other person.
-- Administrative fields: Editorial Approval, PA Content Approval, Migrated Record Approved
-- Notes
 
 ###?? : Performing Arts
 
