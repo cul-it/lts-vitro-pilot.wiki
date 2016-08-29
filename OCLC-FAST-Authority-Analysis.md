@@ -246,61 +246,61 @@ Tag     Rep.    Occ.,%
 005             100.00 # date/time of last update
 008             100.00 # Fixed fields.
 016             100.00 # National Bib Agency Control Number
-   2            100.00
-   a            100.00
-   z              4.56
-034               0.01
-   2              0.01
-   d              0.01
-   e              0.01
-   f              0.01
-   g              0.01
+   2            100.00 # Source
+   a            100.00 # Record control number
+   z              4.56 # Canceled or invalid record control number
+034               0.01 # Coded Cartographic Mathematical Data
+   2              0.01 # Source
+   d              0.01 # Coordinates - westernmost longitude
+   e              0.01 # Coordinates - easternmost longitude
+   f              0.01 # Coordinates - northernmost latitude
+   g              0.01 # Coordinates - southernmost latitude
 040             100.00 # Cataloging Source
-   a            100.00
-   b            100.00
-   c            100.00
-   f            100.00
-043               0.07
-   a              0.07
+   a            100.00 # Original cataloging agency
+   b            100.00 # Language of cataloging
+   c            100.00 # Transcribing agency
+   f            100.00 # Subject heading/thesaurus conventions
+043               0.07 # Geographic Area Code
+   a              0.07 # Geographic area code
 046               1.60 # Special coded dates
-   2              0.04
-   f              0.00
-   g              0.00
-   s              1.49
-   t              0.59
-   u              0.01
-   v              0.02
+   2              0.04 # Source of date scheme
+   f              0.00 # Birth date
+   g              0.00 # Death date
+   s              1.49 # Start period
+   t              0.59 # End period
+   u              0.01 # URI
+   v              0.02 # Source of information
 053               0.07 # LC Classification Number
-   5              0.00
-   a              0.07
-   b              0.00
-   c              0.05
-110             100.00
-   0              0.00
-   a            100.00
-   b             30.29
-   d              0.01
-   z              0.00
-260               0.00
-   i              0.00
-368               1.03
-   2              0.73
-   a              1.03
-   b              0.01
-   c              0.00
-   v              0.00
-370               1.75
-   2              0.73
-   a              0.00
-   c              0.67
-   e              1.42
-   f              0.10
-   g              0.00
-   s              0.02
-   t              0.01
-   u              0.01
-   v              0.02
-371               0.27
+   5              0.00 # Institution to which field applies
+   a              0.07 # Classification number element-single number or beginning number of span
+   b              0.00 # Classification number element-ending number of span
+   c              0.05 # Explanatory term
+110             100.00 # Heading - Corporate Name
+   0              0.00 # URI
+   a            100.00 # Corporate name or jurisdiction name as entry element
+   b             30.29 # Subordinate unit
+   d              0.01 # Date of meeting or treaty signing
+   z              0.00 # Geographic subdivision
+260               0.00 # ???
+   i              0.00 # ???
+368               1.03 # Other Attributes of Person or Corporate Body
+   2              0.73 # Source
+   a              1.03 # Type of corporate body
+   b              0.01 # Type of jurisdiction
+   c              0.00 # Other designation
+   v              0.00 # Source of information
+370               1.75 # Associated Place
+   2              0.73 # Source of term
+   a              0.00 # Place of birth
+   c              0.67 # Associated country
+   e              1.42 # Place of residence/headquarters
+   f              0.10 # Other associated place
+   g              0.00 # Place of origin of work
+   s              0.02 # Start period
+   t              0.01 # End period
+   u              0.01 # URI
+   v              0.02 # Source of information
+371               0.27 # Address
    a              0.24
    b              0.25
    c              0.15
@@ -312,29 +312,29 @@ Tag     Rep.    Occ.,%
    u              0.04
    v              0.05
    z              0.00
-372               0.93
+372               0.93 # Field of Activity
    2              0.83
    a              0.93
    s              0.00
    t              0.00
    u              0.00
    v              0.01
-373     [Y]       0.10
+373     [Y]       0.10 # Associated Group
    2    [Y]       0.07
    a    [Y]       0.10
    s    [Y]       0.01
    t    [Y]       0.00
    u    [Y]       0.00
    v    [Y]       0.00
-374               0.00
+374               0.00 # Occupation
    a              0.00
-375               0.00
+375               0.00 # Gender
    a              0.00
-377               0.77
+377               0.77 # Associated Language
    a              0.77
-380               0.00
+380               0.00 # Form of Work
    a              0.00
-400               0.03
+400               0.03 #
    a              0.03
    b              0.00
    c              0.00
@@ -443,7 +443,7 @@ Tag     Rep.    Occ.,%
  ------
 
  ```
- Statistics for 14974 records
+Statistics for 14974 records
 Tag     Rep.    Occ.,%
 001             100.00
 003             100.00
@@ -643,3 +643,157 @@ Places
 ------
 
 ```
+Statistics for 186244 records
+Tag     Rep.    Occ.,%
+001             100.00
+003             100.00
+005             100.00
+008             100.00
+016             100.00
+   2            100.00
+   a            100.00
+   z              4.13
+034              64.86
+   2             64.84
+   d             64.86
+   e             64.86
+   f             64.86
+   g             64.86
+   z              0.00
+040              99.99
+   a             99.99
+   b             99.99
+   c             99.99
+   f             99.99
+043              99.37
+   a             99.37
+046               0.28
+   2              0.01
+   f              0.00
+   s              0.26
+   t              0.05
+   u              0.00
+   v              0.00
+053               0.02
+   a              0.02
+151             100.00
+   5              0.00
+   a            100.00
+   z             99.58
+368               0.92
+   2              0.52
+   a              0.04
+   b              0.88
+   c              0.00
+   s              0.00
+370               0.57
+   2              0.27
+   a              0.00
+   c              0.50
+   e              0.15
+   f              0.17
+   t              0.00
+371               0.00
+   a              0.00
+   b              0.00
+   c              0.00
+   e              0.00
+   m              0.00
+372               0.00
+   2              0.00
+   a              0.00
+373               0.00
+   2              0.00
+   a              0.00
+   u              0.00
+   v              0.00
+377               0.03
+   2              0.00
+   a              0.03
+386               0.00
+   b              0.00
+400               0.00
+   a              0.00
+   w              0.00
+410               3.37
+   a              3.37
+   b              3.28
+   w              0.05
+411               0.00
+   a              0.00
+   w              0.00
+450               0.02
+   a              0.02
+   w              0.01
+   x              0.00
+451     [Y]      44.19
+   a    [Y]      44.19
+   w    [Y]       2.77
+   x    [Y]       0.00
+   z    [Y]      42.19
+510               0.00
+   0              0.00
+   a              0.00
+511               0.00
+   0              0.00
+   a              0.00
+550              24.56
+   0             24.56
+   a             24.56
+   w              0.00
+   x              0.01
+551              27.91
+   0             27.91
+   a             27.91
+   w              0.34
+   z              4.54
+555               0.00
+   0              0.00
+   a              0.00
+670              75.39
+   a             75.39
+   b             75.39
+680               0.00
+   a              0.00
+   i              0.00
+688     [Y]      94.19
+   a    [Y]      94.19
+700               0.00
+   0              0.00
+   2              0.00
+   a              0.00
+   w              0.00
+710               0.15
+   0              0.15
+   2              0.14
+   9              0.00
+   a              0.15
+   b              0.00
+   w              0.14
+711               0.00
+   0              0.00
+   2              0.00
+   a              0.00
+750               0.04
+   0              0.04
+   2              0.03
+   4              0.04
+   9              0.04
+   a              0.04
+   l              0.03
+   w              0.00
+   x              0.00
+   z              0.00
+751              99.75
+   0             99.75
+   2             10.80
+   4              0.03
+   9             65.12
+   a             99.75
+   l              0.01
+   v              0.05
+   w             15.63
+   x              0.00
+   y              0.00
+   z              2.89
+ ```
