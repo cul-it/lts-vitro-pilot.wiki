@@ -11,29 +11,28 @@ We may decide to not include all the following information, or to include it as 
 | ---------------------- | ---------------------- | ----------------------------- |
 | Affiliation            | madsrdf:hasAffiliation | madsrdf:Affiliation           |
 | Alternate Name         | schema:alternateName   | Literal                       |
-| Biography              |                        |                               |
+| Biography              | dcterms:description*   | Literal                       |
 | Birth Date             | schema:birthDate       | schema:Date                   |
-| Countries of Residence |                        |                               |
+| Countries of Residence | foaf:basedNear*        | foaf:SpatialThing             |
 | Dates Active           |                        |                               |
 | Death Date             | schema:deathDate       | schema:Date                   |
 | First Name             | schema:givenName       | literal                       |
 | Gender                 | schema:gender          | schema:Male/Female or literal |
-| Genre Specialization   |                        |                               |
-| Geographic Affiliation |                        |                               |
+| Genre Specialization   | foaf:topic_interest    | OWL:Thing, I believe          |
+| Has Authority          | madsrdf:isIdentifiedByAuthority | madsrdf:Authority    |
 | Last Name              | schema:familyName      | literal                       |
 | Middle Name            |                        |                               |
 | Nationality            | schema:nationality     | schema:Country                |
-| Nickname               |                        |                               |
+| Nickname               | alt name?              |                               |
 | Places of Activity     |                        |                               |
 | Place of Birth         | schema:birthPlace      | schema:Place                  |
 | Place of Death         | schema:deathPlace      | schema:Place                  |
 | Preferred Biography    |                        |                               |
 | Preferred Gender       |                        |                               |
-| Preferred Name         |                        |                               |
+| Preferred Name         | foaf:name              | Literal                       |
 | Preferred Nationality  |                        |                               |
 | Preferred Role         |                        |                               |
 | Role                   |                        |                               |
-| Scope Note             |                        |                               |
 
 #### madsrdf:Authority, skos:Concept - Descriptive, Administrative
 
@@ -50,6 +49,7 @@ We may decide to not include all the following information, or to include it as 
 | Modified On               |                 |                            |
 | Preferred ArtStor Heading |                 |                            |
 | PA Content Approval       |                 |                            |
+| Scope Note                |                 |                            |
 | SharedShelf Concept ID    |                 |                            |
 | SharedShelf Legacy ID     |                 |                            |
 | Source                    | dcterms:source  | literal for auth datastore |
@@ -61,12 +61,12 @@ We may decide to not include all the following information, or to include it as 
 | Field                 | Namespace Term       | Range               |
 | --------------------- | -------------------- | ------------------- |
 | Alternate Name        | schema:alternateName |                     |
-| Associated Groups     |                      |                     |
+| Associated Groups     | foaf:knows           |                     |
 | Associated Style      |                      |                     |
-| Biography             |                      |                     |
-| Genre Specialization  |                      |                     |
-| Located at            |                      |                     |
-| Nationality           |                      |                     |
+| Biography             | dcterms:description* |                     |
+| Genre Specialization  | foaf:topic_interest  |                     |
+| Located at            | foaf:basedNear*      |                     |
+| Nationality           | schema:nationality   |                     |
 | Nickname              |                      |                     |
 | Date created          |                      |                     |
 | Date dissolved        |                      |                     |
@@ -76,7 +76,6 @@ We may decide to not include all the following information, or to include it as 
 | Preferred Nationality |                      |                     |
 | Preferred Role        |                      |                     |
 | Role                  |                      |                     |
-| Scope Note            |                      |                     |
 | Type                  |                      |                     |
 
 #### madsrdf:Authority, skos:Concept - Descriptive, Administrative
@@ -94,18 +93,19 @@ We may decide to not include all the following information, or to include it as 
 | Modified On               |                 |                     |
 | Preferred ArtStor Heading |                 |                     |
 | PA Content Approval       |                 |                     |
+| Scope Note                |                 |                     |
 | SharedShelf Concept ID    |                 |                     |
 | SharedShelf Legacy ID     |                 |                     |
 | Source                    |                 |                     |
 
-### schema:Event < Performances, Productions
+### schema:Event, event:Event < Performances, Productions
 
 #### Descriptive - Entities
 
 | Field                 | Namespace Term       | Range               |
 | --------------------- | -------------------- | ------------------- |
 | Alternate Name        | schema:alternateName |                     |
-| Associated Groups     |                      |                     |
+| Associated Groups     | event:agent          |                     |
 | Associated Period     |                      |                     |
 | Associated Style      |                      |                     |
 | Contributors          |                      |                     |
