@@ -1,7 +1,15 @@
-LTS Vitro Pilot Profiles
-------------------------
+LTS Vitro Pilot Profiles (In progress)
+--------------------------------------
 
 We may decide to not include all the following information, or to include it as is. These profiles are primarily generated from analysis of the data and metadata we wish to move into this system from legacy datasets.
+
+## Namespaces Used (so far)
+
+ - foaf
+ - madsrdf
+ - schema
+ - dcterms
+ - event
 
 ### foaf:Person // madsrdf:Authority
 
